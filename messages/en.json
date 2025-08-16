@@ -1,0 +1,90 @@
+{
+  "Header": {
+    "home": "Home",
+    "products": "Products",
+    "cart": "Cart"
+  },
+  "HomePage": {
+    "welcome": "Featured Products"
+  },
+  "ProductsPage": {
+    "title": "All Products",
+    "loading": "Loading products...",
+    "error": "An error occurred while loading products.",
+    "filters": {
+      "category": "Category",
+      "allCategories": "All Categories",
+      "minPrice": "Min Price",
+      "maxPrice": "Max Price",
+      "sort": "Sort",
+      "default": "Default",
+      "priceAsc": "Price (Ascending)",
+      "priceDesc": "Price (Descending)"
+    }
+  },
+  "ProductPage": {
+    "addToCart": "Add to Cart",
+    "addedToCart": "added to cart!",
+    "productNotFound": "Product not found."
+  },
+  "CartPage": {
+    "title": "My Cart",
+    "emptyCartMessage": "Your cart is empty.",
+    "continueShopping": "Continue Shopping",
+    "summaryTitle": "Cart Summary",
+    "subtotal": "Subtotal",
+    "checkout": "Checkout"
+  },
+  "Products": {
+    "titles": {
+      "fjallraven_foldsack_no_1_backpack_fits_15_laptops": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+      "mens_casual_premium_slim_fit_t_shirts": "Mens Casual Premium Slim Fit T-Shirts",
+      "mens_cotton_jacket": "Mens Cotton Jacket",
+      "mens_casual_slim_fit": "Mens Casual Slim Fit",
+      "john_hardy_women_s_legends_naga_gold_silver_dragon_station_chain_bracelet": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
+      "solid_gold_petite_micropave": "Solid Gold Petite Micropave",
+      "white_gold_plated_princess": "White Gold Plated Princess",
+      "pierced_owl_rose_gold_plated_stainless_steel_double": "Pierced Owl Rose Gold Plated Stainless Steel Double",
+      "wd_2tb_elements_portable_external_hard_drive_usb_3_0": "WD 2TB Elements Portable External Hard Drive USB 3.0",
+      "sandisk_ssd_plus_1tb_internal_ssd_sata_iii_6_gb_s": "SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s",
+      "silicon_power_256gb_ssd_3d_nand_a55_slc_cache_performance_boost_sata_iii": "Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III",
+      "wd_4tb_gaming_drive_works_with_playstation_4": "WD 4TB Gaming Drive Works with Playstation 4",
+      "acer_sb220q_bi_21_5_inches_full_hd_1920_x_1080_ips_ultra_thin": "Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin",
+      "samsung_49_inch_chg90_144hz_curved_gaming_monitor_lc49hg90dmnxza": "Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA)",
+      "biylaclesen_women_s_3_in_1_snowboard_jacket_winter_coats": "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats",
+      "lock_and_love_women_s_removable_hooded_faux_leather_moto_biker_jacket": "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket",
+      "rain_jacket_women_windbreaker_striped_climbing_raincoats": "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
+      "mbj_women_s_solid_short_sleeve_boat_neck_v": "MBJ Women's Solid Short Sleeve Boat Neck V",
+      "opna_women_s_short_sleeve_moisture": "Opna Women's Short Sleeve Moisture",
+      "danvouy_womens_t_shirt_casual_cotton_short": "DANVOUY Womens T Shirt Casual Cotton Short"
+    },
+    "descriptions": {
+      "fjallraven_foldsack_no_1_backpack_fits_15_laptops": "Your perfect pack for everyday adventures and journeys. It has a padded laptop sleeve that fits a 15-inch laptop.",
+      "mens_casual_premium_slim_fit_t_shirts": "Style and comfort with a premium slim-fit design.",
+      "mens_cotton_jacket": "Classic cotton jacket for men.",
+      "mens_casual_slim_fit": "A lightweight, casual slim-fit t-shirt for men.",
+      "john_hardy_women_s_legends_naga_gold_silver_dragon_station_chain_bracelet": "Handmade gold and silver bracelet inspired by the mythical Naga.",
+      "solid_gold_petite_micropave": "Solid gold ring with delicate micropave detailing.",
+      "white_gold_plated_princess": "Elegant white gold plated necklace with a princess-cut stone.",
+      "pierced_owl_rose_gold_plated_stainless_steel_double": "Stylish rose gold plated stainless steel earrings.",
+      "wd_2tb_elements_portable_external_hard_drive_usb_3_0": "A 2TB portable external hard drive with fast USB 3.0 speeds.",
+      "sandisk_ssd_plus_1tb_internal_ssd_sata_iii_6_gb_s": "A 1TB internal SSD from SanDisk for improved performance.",
+      "silicon_power_256gb_ssd_3d_nand_a55_slc_cache_performance_boost_sata_iii": "A 256GB SSD with 3D NAND for fast data transfer and performance.",
+      "wd_4tb_gaming_drive_works_with_playstation_4": "A 4TB gaming drive that is compatible with Playstation 4 consoles.",
+      "acer_sb220q_bi_21_5_inches_full_hd_1920_x_1080_ips_ultra_thin": "An Acer 21.5-inch Full HD monitor with an ultra-thin IPS display.",
+      "samsung_49_inch_chg90_144hz_curved_gaming_monitor_lc49hg90dmnxza": "A 49-inch curved gaming monitor with a 144Hz refresh rate from Samsung.",
+      "biylaclesen_women_s_3_in_1_snowboard_jacket_winter_coats": "A versatile 3-in-1 snowboard jacket for women, suitable for winter and cold weather.",
+      "lock_and_love_women_s_removable_hooded_faux_leather_moto_biker_jacket": "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket",
+      "rain_jacket_women_windbreaker_striped_climbing_raincoats": "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
+      "mbj_women_s_solid_short_sleeve_boat_neck_v": "MBJ Women's Solid Short Sleeve Boat Neck V",
+      "opna_women_s_short_sleeve_moisture": "Opna Women's Short Sleeve Moisture",
+      "danvouy_womens_t_shirt_casual_cotton_short": "DANVOUY Womens T Shirt Casual Cotton Short"
+    },
+    "categories": {
+      "electronics": "electronics",
+      "jewelery": "jewelery",
+      "men_s_clothing": "men's clothing",
+      "women_s_clothing": "women's clothing"
+    }
+  }
+}

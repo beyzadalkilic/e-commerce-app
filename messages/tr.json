@@ -1,0 +1,90 @@
+{
+    "Header": {
+        "home": "Anasayfa",
+        "products": "Ürünler",
+        "cart": "Sepet"
+    },
+    "HomePage": {
+        "welcome": "Öne Çıkan Ürünler"
+    },
+    "ProductsPage": {
+        "title": "Tüm Ürünler",
+        "loading": "Ürünler yükleniyor...",
+        "error": "Ürünler yüklenirken bir hata oluştu.",
+        "filters": {
+            "category": "Kategori",
+            "allCategories": "Tüm Kategoriler",
+            "minPrice": "Min Fiyat",
+            "maxPrice": "Max Fiyat",
+            "sort": "Sıralama",
+            "default": "Varsayılan",
+            "priceAsc": "Fiyata Göre Artan",
+            "priceDesc": "Fiyata Göre Azalan"
+        }
+    },
+    "ProductPage": {
+        "addToCart": "Sepete Ekle",
+        "addedToCart": "sepete eklendi!",
+        "productNotFound": "Ürün bulunamadı."
+    },
+    "CartPage": {
+        "title": "Sepetim",
+        "emptyCartMessage": "Sepetinizde ürün bulunmamaktadır.",
+        "continueShopping": "Alışverişe Devam Et",
+        "summaryTitle": "Sepet Özeti",
+        "subtotal": "Toplam Tutar",
+        "checkout": "Ödeme Yap"
+    },
+    "Products": {
+        "titles": {
+            "fjallraven_foldsack_no_1_backpack_fits_15_laptops": "Fjallraven Sırt Çantası",
+            "mens_casual_premium_slim_fit_t_shirts": "Erkek Tişörtleri",
+            "mens_cotton_jacket": "Erkek Pamuk Ceket",
+            "mens_casual_slim_fit": "Erkek Casual Slim Fit",
+            "john_hardy_women_s_legends_naga_gold_silver_dragon_station_chain_bracelet": "John Hardy Kadın Zincir Bileklik",
+            "solid_gold_petite_micropave": "Som Altın Taşlı Yüzük",
+            "white_gold_plated_princess": "Beyaz Altın Prenses Kolye",
+            "pierced_owl_rose_gold_plated_stainless_steel_double": "Rose Gold Çelik Küpe",
+            "wd_2tb_elements_portable_external_hard_drive_usb_3_0": "WD 2TB Taşınabilir Disk",
+            "sandisk_ssd_plus_1tb_internal_ssd_sata_iii_6_gb_s": "SanDisk 1TB SSD",
+            "silicon_power_256gb_ssd_3d_nand_a55_slc_cache_performance_boost_sata_iii": "Silicon Power 256GB SSD",
+            "wd_4tb_gaming_drive_works_with_playstation_4": "WD 4TB Oyun Diski",
+            "acer_sb220q_bi_21_5_inches_full_hd_1920_x_1080_ips_ultra_thin": "Acer 21.5 inç Full HD Monitör",
+            "samsung_49_inch_chg90_144hz_curved_gaming_monitor_lc49hg90dmnxza": "Samsung 49 inç Kavisli Oyuncu Monitörü",
+            "biylaclesen_women_s_3_in_1_snowboard_jacket_winter_coats": "BIYLACLESEN Kadın 3'ü 1 Arada Mont",
+            "lock_and_love_women_s_removable_hooded_faux_leather_moto_biker_jacket": "Lock and Love Kadın Kapüşonlu Suni Deri Ceket",
+            "rain_jacket_women_windbreaker_striped_climbing_raincoats": "Yağmurluk Kadın Çizgili Mont",
+            "mbj_women_s_solid_short_sleeve_boat_neck_v": "MBJ Kadın Kısa Kollu Bluz",
+            "opna_women_s_short_sleeve_moisture": "Opna Kadın Kısa Kollu Nem Alan Tişört",
+            "danvouy_womens_t_shirt_casual_cotton_short": "DANVOUY Kadın Pamuklu Tişört"
+        },
+        "descriptions": {
+            "fjallraven_foldsack_no_1_backpack_fits_15_laptops": "Sırt çantası. Dizüstü bilgisayarınız için uygun bir bölmesi vardır.",
+            "mens_casual_premium_slim_fit_t_shirts": "Erkekler için ince kesim tişört. Günlük kullanım için idealdir.",
+            "mens_cotton_jacket": "Erkekler için pamuklu ceket.",
+            "mens_casual_slim_fit": "Erkekler için rahat ve ince kesim tişört.",
+            "john_hardy_women_s_legends_naga_gold_silver_dragon_station_chain_bracelet": "John Hardy'nin kadınlar için efsanevi Naga altın ve gümüş ejderha zincir bilekliği.",
+            "solid_gold_petite_micropave": "Som altından yapılmış küçük taşlı bir yüzük.",
+            "white_gold_plated_princess": "Beyaz Altın Prenses Kolye",
+            "pierced_owl_rose_gold_plated_stainless_steel_double": "Rose Gold kaplama paslanmaz çelikten çift küpe.",
+            "wd_2tb_elements_portable_external_hard_drive_usb_3_0": "WD marka 2TB harici taşınabilir hard disk. USB 3.0 ile uyumludur.",
+            "sandisk_ssd_plus_1tb_internal_ssd_sata_iii_6_gb_s": "SanDisk marka 1TB dahili SSD.",
+            "silicon_power_256gb_ssd_3d_nand_a55_slc_cache_performance_boost_sata_iii": "Silicon Power 256GB SSD. Yüksek performanslı bir üründür.",
+            "wd_4tb_gaming_drive_works_with_playstation_4": "WD marka 4TB oyun diski. Playstation 4 ile uyumludur.",
+            "acer_sb220q_bi_21_5_inches_full_hd_1920_x_1080_ips_ultra_thin": "Acer marka 21.5 inç ultra ince Full HD (1920 x 1080) IPS monitör.",
+            "samsung_49_inch_chg90_144hz_curved_gaming_monitor_lc49hg90dmnxza": "Samsung 49 inç 144Hz kavisli oyuncu monitörü.",
+            "biylaclesen_women_s_3_in_1_snowboard_jacket_winter_coats": "BIYLACLESEN Kadın 3'ü 1 Arada Mont.",
+            "lock_and_love_women_s_removable_hooded_faux_leather_moto_biker_jacket": "Lock and Love Kadın Kapüşonlu Suni Deri Ceket.",
+            "rain_jacket_women_windbreaker_striped_climbing_raincoats": "Kadınlar için çizgili, rüzgar geçirmez dağcı yağmurluğu.",
+            "mbj_women_s_solid_short_sleeve_boat_neck_v": "MBJ kadınlar için düz renkli, kısa kollu, kayık yakalı bluz.",
+            "opna_women_s_short_sleeve_moisture": "Opna kadınlar için kısa kollu, nem alan tişört.",
+            "danvouy_womens_t_shirt_casual_cotton_short": "DANVOUY kadınlar için rahat kesim, pamuklu, kısa kollu tişört."
+        },
+        "categories": {
+            "electronics": "Elektronik",
+            "jewelery": "Mücevher",
+            "men_s_clothing": "Erkek Giyim",
+            "women_s_clothing": "Kadın Giyim"
+        }
+    }
+}
